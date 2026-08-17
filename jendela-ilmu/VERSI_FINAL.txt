@@ -1,0 +1,7 @@
+JENDELA ILMU - VERSI FINAL
+===========================
+Framework : CodeIgniter 3.1.13
+Database  : jendela_ilmu
+Base URL  : http://localhost/jendela-ilmu/
+Session   : application/cache/sessions
+Status    : Final untuk pengujian lokal XAMPP macOS

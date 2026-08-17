@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+._*
+__MACOSX/
+
+# CodeIgniter session
+application/cache/sessions/*
+!application/cache/sessions/index.html
+
+# CodeIgniter logs
+application/logs/*
+!application/logs/index.html
+
+# Temporary files
+*.tmp
+*.log
+
+# Editor
+.vscode/
+.idea/

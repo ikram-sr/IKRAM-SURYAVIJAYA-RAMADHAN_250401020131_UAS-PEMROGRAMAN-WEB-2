@@ -1,0 +1,66 @@
+JENDELA ILMU - KONFIGURASI WEB FINAL
+====================================
+
+A. INFORMASI APLIKASI
+Nama aplikasi : Jendela Ilmu
+Jenis         : Perpustakaan Buku Digital
+Framework     : CodeIgniter 3.1.13
+Database      : MySQL / MariaDB
+Driver DB     : mysqli
+Web Server    : Apache (XAMPP)
+
+B. URL LOKAL
+Folder XAMPP  : /Applications/XAMPP/xamppfiles/htdocs/jendela-ilmu/
+Base URL      : http://localhost/jendela-ilmu/
+Katalog       : http://localhost/jendela-ilmu/
+Login Admin   : http://localhost/jendela-ilmu/index.php/login
+Dashboard     : http://localhost/jendela-ilmu/index.php/admin
+Daftar Buku   : http://localhost/jendela-ilmu/index.php/admin/books
+Tambah Buku   : http://localhost/jendela-ilmu/index.php/admin/books/create
+
+C. DATABASE
+Nama database : jendela_ilmu
+Hostname      : 127.0.0.1
+Username      : root
+Password      : (kosong - default XAMPP)
+Charset       : utf8mb4
+Collation     : utf8mb4_unicode_ci
+
+File konfigurasi database:
+application/config/database.php
+
+D. AKUN ADMINISTRATOR DEMO
+Username      : admin
+Password      : admin123
+
+E. SESSION
+Driver        : files
+Cookie name   : jendela_session
+Save path     : application/cache/sessions
+Expiration    : 7200 detik
+
+Konfigurasi:
+$config['sess_driver'] = 'files';
+$config['sess_save_path'] = APPPATH.'cache/sessions';
+
+Jika muncul error permission session di macOS/XAMPP:
+sudo chmod 777 /Applications/XAMPP/xamppfiles/htdocs/jendela-ilmu/application/cache/sessions
+Kemudian restart Apache.
+
+F. KEAMANAN FORM
+CSRF Protection : Aktif
+Token name      : jendela_csrf
+Cookie name     : jendela_csrf_cookie
+
+G. FILE KONFIGURASI UTAMA
+- application/config/config.php
+- application/config/database.php
+- application/config/routes.php
+- application/config/autoload.php
+
+H. CARA MENJALANKAN SINGKAT
+1. Ekstrak project ke folder htdocs dengan nama jendela-ilmu.
+2. Jalankan Apache dan MySQL di XAMPP.
+3. Import jendela_ilmu.sql melalui http://localhost/phpmyadmin.
+4. Buka http://localhost/jendela-ilmu/.
+5. Login admin menggunakan admin / admin123.

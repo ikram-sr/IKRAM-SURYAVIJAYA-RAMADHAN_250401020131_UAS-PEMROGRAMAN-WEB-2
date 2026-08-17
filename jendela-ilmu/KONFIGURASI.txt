@@ -1,0 +1,24 @@
+JENDELA ILMU - KONFIGURASI LOKAL
+====================================
+Framework   : CodeIgniter 3.1.13
+Database    : MySQL/MariaDB
+Nama DB     : jendela_ilmu
+Base URL    : http://localhost/jendela-ilmu/
+Katalog     : http://localhost/jendela-ilmu/
+Login Admin : http://localhost/jendela-ilmu/index.php/login
+Dashboard   : http://localhost/jendela-ilmu/index.php/admin
+
+Akun admin demo:
+Username    : admin
+Password    : admin123
+
+Lokasi konfigurasi:
+- application/config/config.php
+- application/config/database.php
+- application/config/routes.php
+
+Default koneksi XAMPP:
+hostname    : 127.0.0.1
+username    : root
+password    : (kosong)
+database    : jendela_ilmu
